@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# Node and frontend output
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Python environments, caches, and test output
+__pycache__/
+*.py[cod]
+*.db
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Generated demo artifacts and temporary assets
+assets/reports/
+assets/screenshots/generated/
+tmp/
+temp/
+
+# Logs and operating-system/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,61 @@
+{
+  "name": "@carebridge/shared",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./contracts": {
+      "types": "./dist/contracts/api.d.ts",
+      "default": "./dist/contracts/api.js"
+    },
+    "./dto": {
+      "types": "./dist/dto/pagination.d.ts",
+      "default": "./dist/dto/pagination.js"
+    },
+    "./events": {
+      "types": "./dist/events/event-envelope.d.ts",
+      "default": "./dist/events/event-envelope.js"
+    },
+    "./schemas": {
+      "types": "./dist/schemas/json-value.d.ts",
+      "default": "./dist/schemas/json-value.js"
+    },
+    "./constants": {
+      "types": "./dist/constants/http.d.ts",
+      "default": "./dist/constants/http.js"
+    },
+    "./models": {
+      "types": "./dist/models/resource.d.ts",
+      "default": "./dist/models/resource.js"
+    },
+    "./errors": {
+      "types": "./dist/errors/shared-error.d.ts",
+      "default": "./dist/errors/shared-error.js"
+    },
+    "./utilities": {
+      "types": "./dist/utilities/correlation.d.ts",
+      "default": "./dist/utilities/correlation.js"
+    },
+    "./validation": {
+      "types": "./dist/validation/sensor-event.d.ts",
+      "default": "./dist/validation/sensor-event.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2"
+  }
+}
